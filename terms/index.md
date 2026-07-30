@@ -60,7 +60,7 @@ exporting finished reports are the practical means of doing so.
 
 ## 6. Subscription
 
-The first report is free. Generating further reports requires an active
+The first three reports are free.Generating further reports requires an active
 subscription, sold through the Apple App Store and billed to your Apple ID.
 Subscriptions renew automatically unless cancelled at least 24 hours before the
 end of the current period. You can manage or cancel a subscription in your Apple
