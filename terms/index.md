@@ -1,6 +1,6 @@
 # Terms of Use — Crownwise
 
-**Last updated: 29 July 2026**
+**Last updated: 10 October 2026**
 
 Please read these terms before using Crownwise (the "App"). By using the App you
 agree to them. If you do not agree, do not use the App.
@@ -58,13 +58,25 @@ your device is lost, damaged, reset, or if the App is deleted.
 **Keep your own backups.** Device backup (for example iCloud device backup) and
 exporting finished reports are the practical means of doing so.
 
-## 6. Subscription
+## 6. Paid access
 
-The first three reports are free.Generating further reports requires an active
-subscription, sold through the Apple App Store and billed to your Apple ID.
-Subscriptions renew automatically unless cancelled at least 24 hours before the
-end of the current period. You can manage or cancel a subscription in your Apple
-ID settings. Refunds are handled by Apple under its own policies.
+Starting an assessment and generating a report require paid access (Crownwise
+Pro), sold through the Apple App Store and billed to your Apple ID. Two options
+are offered:
+
+- a **monthly subscription**, which renews automatically unless cancelled at
+  least 24 hours before the end of the current period. New subscribers may be
+  offered a free trial; unless it is cancelled at least 24 hours before the trial
+  ends, the subscription begins and the first month is charged when it ends; and
+- a **one-time Lifetime purchase**, which is paid once and does not renew.
+
+Assessments already on your device remain readable without paid access.
+Installations that used version 1.0.1 of the App keep whatever remains of the
+three free reports that version included.
+
+You can manage or cancel a subscription in your Apple ID settings, and you can
+restore a previous purchase from within the App at any time. Refunds are handled
+by Apple under its own policies.
 
 ## 7. Disclaimer of warranties
 

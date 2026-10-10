@@ -1,6 +1,6 @@
 # Privacy Policy — Crownwise
 
-**Last updated: 29 July 2026**
+**Last updated: 10 October 2026**
 
 ## The short version
 
@@ -49,16 +49,19 @@ service, not by us. We are not a party to it and never see the file.
 
 ## Third-party services
 
-**RevenueCat** handles subscription purchases. When you subscribe, RevenueCat
-receives an anonymous app-user identifier and the purchase receipt from Apple in
-order to verify your entitlement. It does not receive your assessments,
-photographs, reports or assessor profile. See
+**RevenueCat** handles purchases. When the App starts, and when the purchase
+screen loads its prices, the App contacts RevenueCat. RevenueCat receives an
+anonymous identifier created on your device, technical details such as the App
+version and your App Store country, and your purchase history with Crownwise,
+including Apple's receipt if you buy. It uses them to check what you have paid
+for and whether a free trial is open to you. It does not receive your
+assessments, photographs, reports or assessor profile. See
 [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
 
 **Apple** processes the payment itself under its own privacy policy. We never see
 your payment details.
 
-If you never subscribe, the App makes no network requests at all.
+Apart from these purchase checks, the App makes no network requests.
 
 ## Children
 
