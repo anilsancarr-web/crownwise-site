@@ -4,19 +4,23 @@
 
 ## The short version
 
-**Crownwise does not collect your data.** There is no account, no server holding
-your work, and no analytics or tracking of any kind. Everything you record stays
-on your device.
+**Crownwise does not collect your work.** There is no account, no server holding
+your assessments, and no usage analytics or tracking. Everything you record stays
+on your device. The only data that leaves it is a purchase check, described
+below.
 
 ---
 
 ## What we collect
 
-**Nothing.**
+**Only what a purchase check needs.** RevenueCat, which handles purchases for us,
+keeps an anonymous identifier created on your device and your purchase history
+with Crownwise (see Third-party services). It is not linked to your name or
+contact details and is not used for tracking.
 
 We do not operate a backend that stores your assessments. We do not collect
 personal information, usage analytics, crash telemetry, advertising identifiers,
-location history, or any other data about you or your work.
+location history, or any data about your work.
 
 ## What stays on your device
 
@@ -37,7 +41,7 @@ Apple's terms rather than ours. Deleting the App removes it.
 | Permission | Why | If you decline |
 |---|---|---|
 | **Camera** | To attach photographs to the finding you are recording | You can use the App fully; you cannot capture photographs |
-| **Photo library** (add) | To save a finished report to your photos, if you choose to | Reports can still be shared by other means |
+| **Photo library** | To attach existing photographs to the finding you are recording, if you choose to | You can use the App fully; you cannot attach photographs from your library |
 
 Photographs never leave your device except when **you** share a report.
 
@@ -69,9 +73,10 @@ Crownwise is a professional tool and is not directed at children.
 
 ## Your rights
 
-Because we hold no data about you, there is nothing for us to export, correct or
-delete. Your data is in your hands: it is on your device, and deleting the App
-deletes it.
+We hold no data about you ourselves. RevenueCat holds the anonymous purchase
+record; to have it deleted, email us with the order ID from Apple's receipt and
+we will ask RevenueCat to delete it. Everything else is on your device, and
+deleting the App deletes it.
 
 ## Changes
 
